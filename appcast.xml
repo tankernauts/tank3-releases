@@ -4,12 +4,12 @@
         <title>Tank3</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Wed, 16 Dec 2026 21:07:50 +0000</pubDate>
-            <sparkle:version>200</sparkle:version>
+            <pubDate>Fri, 18 Dec 2026 15:09:42 +0000</pubDate>
+            <sparkle:version>201</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/tankernauts/tank3-releases/releases/download/v0.1.0-r000200-ca81751b/Tank3.dmg" length="30493663" type="application/octet-stream" sparkle:edSignature="cvhFduu3FU5cJEHrBrMNAZbaLs7GDrxmjJxqq3s+gGZkvN7gapqodc3iDYwGsjhmkkP5fRxFClr1f7B/fIGpCQ=="/>
+            <enclosure url="https://github.com/tankernauts/tank3-releases/releases/download/v0.1.0-r000201-a1c51ccb/Tank3.dmg" length="30506271" type="application/octet-stream" sparkle:edSignature="fgMJc25JyntAEH9Zi80SQAwwIUZWqVodXU/x6raWbPjCXa6G3fYrOE8vr/SiCLJ6oGr88OLl/3QQMVdFsjwVAQ=="/>
         </item>
     </channel>
 </rss>
